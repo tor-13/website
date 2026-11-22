@@ -1,18 +1,5 @@
 [
   {
-    "id": "2522",
-    "title": "25 Jahre Scorbut / Record release party",
-    "starts_at": "2026-11-21T19:00:00+01:00",
-    "date_iso": "2026-11-21",
-    "weekday": "Sa",
-    "day": "21",
-    "month": "Nov",
-    "time": "19:00",
-    "location": "Basdorfer Weg 1a",
-    "ticket_url": "https://qrticket.de/ticketbestellung.php?idveranstaltung=2522",
-    "poster": "/assets/events/2522.jpg"
-  },
-  {
     "id": "2667",
     "title": "TIMETRAVEL - Just 80s, 90s, 2000er",
     "starts_at": "2026-12-04T21:00:00+01:00",
