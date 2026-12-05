@@ -1,18 +1,5 @@
 [
   {
-    "id": "2667",
-    "title": "TIMETRAVEL - Just 80s, 90s, 2000er",
-    "starts_at": "2026-12-04T21:00:00+01:00",
-    "date_iso": "2026-12-04",
-    "weekday": "Fr",
-    "day": "04",
-    "month": "Dez",
-    "time": "21:00",
-    "location": "TOR13 Basdorfer Weg 1a in Wandlitz",
-    "ticket_url": "https://qrticket.de/ticketbestellung.php?idveranstaltung=2667",
-    "poster": "/assets/events/2667.jpg"
-  },
-  {
     "id": "2601",
     "title": "QUIZ NIGHT",
     "starts_at": "2026-12-18T18:00:00+01:00",
