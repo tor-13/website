@@ -1,18 +1,5 @@
 [
   {
-    "id": "2601",
-    "title": "QUIZ NIGHT",
-    "starts_at": "2026-12-18T18:00:00+01:00",
-    "date_iso": "2026-12-18",
-    "weekday": "Fr",
-    "day": "18",
-    "month": "Dez",
-    "time": "18:00",
-    "location": "TOR13 Basdorfer Weg 1a in Wandlitz",
-    "ticket_url": "https://qrticket.de/ticketbestellung.php?idveranstaltung=2601",
-    "poster": "/assets/events/2601.jpg"
-  },
-  {
     "id": "2668",
     "title": "HO HO HO - Clubhits der 90er & 2000er",
     "starts_at": "2026-12-27T21:00:00+01:00",
