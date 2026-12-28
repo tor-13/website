@@ -1,18 +1,5 @@
 [
   {
-    "id": "2668",
-    "title": "HO HO HO - Clubhits der 90er & 2000er",
-    "starts_at": "2026-12-27T21:00:00+01:00",
-    "date_iso": "2026-12-27",
-    "weekday": "So",
-    "day": "27",
-    "month": "Dez",
-    "time": "21:00",
-    "location": "TOR13 Basdorfer Weg 1a in Wandlitz",
-    "ticket_url": "https://qrticket.de/ticketbestellung.php?idveranstaltung=2668",
-    "poster": "/assets/events/2668.jpg"
-  },
-  {
     "id": "2659",
     "title": "BONHSON Live AC/DC Coverband",
     "starts_at": "2027-02-26T20:30:00+01:00",
