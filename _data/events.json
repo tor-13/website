@@ -13,6 +13,32 @@
     "poster": "/assets/events/2659.jpg"
   },
   {
+    "id": "2808",
+    "title": "Klubnacht - Aufschwung Wandlitz",
+    "starts_at": "2027-03-13T21:00:00+01:00",
+    "date_iso": "2027-03-13",
+    "weekday": "Sa",
+    "day": "13",
+    "month": "Mär",
+    "time": "21:00",
+    "location": "Tor13",
+    "ticket_url": "https://qrticket.de/ticketbestellung.php?idveranstaltung=2808",
+    "poster": "/assets/events/2808.jpg"
+  },
+  {
+    "id": "2809",
+    "title": "Live im TOR13 Böhse Onkelz Abend mit Dirk und Durstig + Dreckstreetboyz",
+    "starts_at": "2027-07-03T20:00:00+02:00",
+    "date_iso": "2027-07-03",
+    "weekday": "Sa",
+    "day": "03",
+    "month": "Jul",
+    "time": "20:00",
+    "location": "TOR13 Basdorfer Weg 1a in Wandlitz",
+    "ticket_url": "https://qrticket.de/ticketbestellung.php?idveranstaltung=2809",
+    "poster": null
+  },
+  {
     "id": "2742",
     "title": "Northern Lite Zeitgeist Zombie Tour 2027",
     "starts_at": "2027-11-05T22:30:00+01:00",
